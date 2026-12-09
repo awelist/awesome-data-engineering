@@ -142,6 +142,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Designing Data-Intensive Applications](https://dataintensive.net/) – Foundational book on scalable data systems.
 - [Streaming Systems](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) – Concepts and architectures for stream processing.
 - [Data Engineering Best Practices](https://www.getdbt.com/blog/) – Modern data engineering workflows.
+- [Data Engineering: From Zero to Production & Interview Ready](https://www.prepnplaced.com/data-engineering-book) – Free 244-page PDF book on SQL, Python, data modeling, cloud, Spark, Airflow, Kafka and a portfolio project.
 
 ### Courses
 - *Data Engineering Fundamentals* – Core data pipeline concepts.
