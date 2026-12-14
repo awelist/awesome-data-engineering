@@ -137,6 +137,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) – Free hands-on data engineering course.
 - [Apache Spark Documentation](https://spark.apache.org/docs/latest/) – Official Spark guides and examples.
 - [Kafka Documentation](https://kafka.apache.org/documentation/) – Official Kafka tutorials.
+- [D8Loop](https://d8loop.com) – Data engineering interview practice: data modeling, pipeline design, SQL and Spark scenarios with reviewed answers. Free tier; paid plan for the full set.
 
 ### Guides
 - [Designing Data-Intensive Applications](https://dataintensive.net/) – Foundational book on scalable data systems.
