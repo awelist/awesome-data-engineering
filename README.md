@@ -107,6 +107,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OpenLineage](https://openlineage.io/) – Open standard for capturing data lineage.
 - [DataHub](https://datahubproject.io/) – Open-source metadata and data catalog.
 - [Amundsen](https://www.amundsen.io/) – Data discovery and metadata engine.
+- [CAT by justcat.it](https://justcat.it) – Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents. Closed-source; free plan and paid plans.
 
 ## Observability & Reliability
 
