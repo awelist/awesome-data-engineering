@@ -143,6 +143,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Designing Data-Intensive Applications](https://dataintensive.net/) – Foundational book on scalable data systems.
 - [Streaming Systems](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) – Concepts and architectures for stream processing.
 - [Data Engineering Best Practices](https://www.getdbt.com/blog/) – Modern data engineering workflows.
+- [Vector87](https://vector87.com/) – Enterprise Data and AI job market benchmark tracking roles, technical skills, and hiring trends across S&P 500 and European Top 100 corporate ATS portals.
 
 ### Courses
 - *Data Engineering Fundamentals* – Core data pipeline concepts.
