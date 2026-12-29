@@ -1,34 +1,34 @@
-# Awesome Data Engineering [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Data Engineering
 
-[![DOI](https://zenodo.org/badge/1123974508.svg)](https://doi.org/10.5281/zenodo.19673251) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1123974508.svg)](https://doi.org/10.5281/zenodo.19673251)
+
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
+- [Data Ingestion & Integration](#data-ingestion-integration)
+- [Streaming & Event Processing](#streaming-event-processing)
+- [Data Transformation & Modeling](#data-transformation-modeling)
+- [Workflow Orchestration](#workflow-orchestration)
+- [Storage, Warehousing & Lakehouses](#storage-warehousing-lakehouses)
+- [Query Engines & Analytics](#query-engines-analytics)
+- [NoSQL & Specialized Datastores](#nosql-specialized-datastores)
+- [Data Quality, Governance & Lineage](#data-quality-governance-lineage)
+- [Observability & Reliability](#observability-reliability)
+- [Infrastructure & Platforms](#infrastructure-platforms)
+- [Data Engineering on the Cloud](#data-engineering-on-the-cloud)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, platforms, architectures, and learning resources for **data engineering**, covering data ingestion, transformation, storage, orchestration, and reliable data infrastructure at scale.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Foundations & Concepts](#foundations--concepts)
-- [Data Ingestion & Integration](#data-ingestion--integration)
-- [Streaming & Event Processing](#streaming--event-processing)
-- [Data Transformation & Modeling](#data-transformation--modeling)
-- [Workflow Orchestration](#workflow-orchestration)
-- [Storage, Warehousing & Lakehouses](#storage-warehousing--lakehouses)
-- [Query Engines & Analytics](#query-engines--analytics)
-- [NoSQL & Specialized Datastores](#nosql--specialized-datastores)
-- [Data Quality, Governance & Lineage](#data-quality-governance--lineage)
-- [Observability & Reliability](#observability--reliability)
-- [Infrastructure & Platforms](#infrastructure--platforms)
-- [Data Engineering on the Cloud](#data-engineering-on-the-cloud)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & Concepts
 
@@ -134,17 +134,20 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) – Free hands-on data engineering course.
 - [Apache Spark Documentation](https://spark.apache.org/docs/latest/) – Official Spark guides and examples.
 - [Kafka Documentation](https://kafka.apache.org/documentation/) – Official Kafka tutorials.
 - [D8Loop](https://d8loop.com) – Data engineering interview practice: data modeling, pipeline design, SQL and Spark scenarios with reviewed answers. Free tier; paid plan for the full set.
 
 ### Guides
+
 - [Designing Data-Intensive Applications](https://dataintensive.net/) – Foundational book on scalable data systems.
 - [Streaming Systems](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) – Concepts and architectures for stream processing.
 - [Data Engineering Best Practices](https://www.getdbt.com/blog/) – Modern data engineering workflows.
 
 ### Courses
+
 - *Data Engineering Fundamentals* – Core data pipeline concepts.
 - *Streaming Data Engineering* – Real-time data processing architectures.
 - *Cloud Data Engineering* – Building scalable pipelines in the cloud.
@@ -165,4 +168,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
